@@ -1,0 +1,80 @@
+Start testing: Oct 26 22:37 -03
+----------------------------------------------------------
+1/1 Testing: test_linear_programming
+1/1 Test: test_linear_programming
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/linear_programming/build/bin/linear_programming"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/linear_programming/build
+"test_linear_programming" start time: Oct 26 22:37 -03
+Output:
+----------------------------------------------------------
+I1026 22:37:52.457904  164645 linear_programming.cc:31] ---- Linear programming example with GLOP ----
+I1026 22:37:52.458458  164645 linear_programming.cc:78] Number of variables = 3
+I1026 22:37:52.458478  164645 linear_programming.cc:79] Number of constraints = 3
+I1026 22:37:52.458806  164645 linear_programming.cc:88] Problem solved in 0 milliseconds
+I1026 22:37:52.458813  164645 linear_programming.cc:91] Optimal objective value = 733.333
+I1026 22:37:52.458822  164645 linear_programming.cc:94] x1 = 33.3333
+I1026 22:37:52.458823  164645 linear_programming.cc:95] x2 = 66.6667
+I1026 22:37:52.458824  164645 linear_programming.cc:96] x3 = 0
+I1026 22:37:52.458825  164645 linear_programming.cc:98] Advanced usage:
+I1026 22:37:52.458826  164645 linear_programming.cc:99] Problem solved in 2 iterations
+I1026 22:37:52.458828  164645 linear_programming.cc:100] x1: reduced cost = 0
+I1026 22:37:52.458828  164645 linear_programming.cc:101] x2: reduced cost = 0
+I1026 22:37:52.458829  164645 linear_programming.cc:102] x3: reduced cost = -2.66667
+I1026 22:37:52.458830  164645 linear_programming.cc:104] c0: dual value = 3.33333 activity = 100
+I1026 22:37:52.458832  164645 linear_programming.cc:106] c1: dual value = 0.666667 activity = 600
+I1026 22:37:52.458834  164645 linear_programming.cc:108] c2: dual value = -0 activity = 200
+I1026 22:37:52.458853  164645 linear_programming.cc:31] ---- Linear programming example with CLP ----
+I1026 22:37:52.458927  164645 linear_programming.cc:78] Number of variables = 3
+I1026 22:37:52.458928  164645 linear_programming.cc:79] Number of constraints = 3
+I1026 22:37:52.459221  164645 linear_programming.cc:88] Problem solved in 0 milliseconds
+I1026 22:37:52.459224  164645 linear_programming.cc:91] Optimal objective value = 733.333
+I1026 22:37:52.459226  164645 linear_programming.cc:94] x1 = 33.3333
+I1026 22:37:52.459227  164645 linear_programming.cc:95] x2 = 66.6667
+I1026 22:37:52.459229  164645 linear_programming.cc:96] x3 = 0
+I1026 22:37:52.459230  164645 linear_programming.cc:98] Advanced usage:
+I1026 22:37:52.459230  164645 linear_programming.cc:99] Problem solved in 2 iterations
+I1026 22:37:52.459231  164645 linear_programming.cc:100] x1: reduced cost = -8.88178e-16
+I1026 22:37:52.459232  164645 linear_programming.cc:101] x2: reduced cost = 0
+I1026 22:37:52.459233  164645 linear_programming.cc:102] x3: reduced cost = -2.66667
+I1026 22:37:52.459234  164645 linear_programming.cc:104] c0: dual value = 3.33333 activity = 100
+I1026 22:37:52.459235  164645 linear_programming.cc:106] c1: dual value = 0.666667 activity = 600
+I1026 22:37:52.459236  164645 linear_programming.cc:108] c2: dual value = -0 activity = 200
+I1026 22:37:52.459253  164645 linear_programming.cc:31] ---- Linear programming example with GUROBI_LP ----
+W1026 22:37:52.459413  164645 environment.cc:36] NOT_FOUND: Could not find the Gurobi shared library. Looked in: [/opt/gurobi1201/linux64/lib/libgurobi120.so', '/opt/gurobi1201/linux64/lib64/libgurobi120.so', '/opt/gurobi/linux64/lib/libgurobi120.so', '/opt/gurobi/linux64/lib64/libgurobi120.so', '/opt/gurobi1200/linux64/lib/libgurobi120.so', '/opt/gurobi1200/linux64/lib64/libgurobi120.so', '/opt/gurobi/linux64/lib/libgurobi120.so', '/opt/gurobi/linux64/lib64/libgurobi120.so', '/opt/gurobi1103/linux64/lib/libgurobi110.so', '/opt/gurobi1103/linux64/lib64/libgurobi110.so', '/opt/gurobi/linux64/lib/libgurobi110.so', '/opt/gurobi/linux64/lib64/libgurobi110.so', '/opt/gurobi1102/linux64/lib/libgurobi110.so', '/opt/gurobi1102/linux64/lib64/libgurobi110.so', '/opt/gurobi/linux64/lib/libgurobi110.so', '/opt/gurobi/linux64/lib64/libgurobi110.so', '/opt/gurobi1101/linux64/lib/libgurobi110.so', '/opt/gurobi1101/linux64/lib64/libgurobi110.so', '/opt/gurobi/linux64/lib/libgurobi110.so', '/opt/gurobi/linux64/lib64/libgurobi110.so', '/opt/gurobi1100/linux64/lib/libgurobi110.so', '/opt/gurobi1100/linux64/lib64/libgurobi110.so', '/opt/gurobi/linux64/lib/libgurobi110.so', '/opt/gurobi/linux64/lib64/libgurobi110.so', '/opt/gurobi1003/linux64/lib/libgurobi100.so', '/opt/gurobi1003/linux64/lib64/libgurobi100.so', '/opt/gurobi/linux64/lib/libgurobi100.so', '/opt/gurobi/linux64/lib64/libgurobi100.so', '/opt/gurobi1002/linux64/lib/libgurobi100.so', '/opt/gurobi1002/linux64/lib64/libgurobi100.so', '/opt/gurobi/linux64/lib/libgurobi100.so', '/opt/gurobi/linux64/lib64/libgurobi100.so', '/opt/gurobi1001/linux64/lib/libgurobi100.so', '/opt/gurobi1001/linux64/lib64/libgurobi100.so', '/opt/gurobi/linux64/lib/libgurobi100.so', '/opt/gurobi/linux64/lib64/libgurobi100.so', '/opt/gurobi1000/linux64/lib/libgurobi100.so', '/opt/gurobi1000/linux64/lib64/libgurobi100.so', '/opt/gurobi/linux64/lib/libgurobi100.so', '/opt/gurobi/linux64/lib64/libgurobi100.so', '/opt/gurobi952/linux64/lib/libgurobi95.so', '/opt/gurobi952/linux64/lib64/libgurobi95.so', '/opt/gurobi/linux64/lib/libgurobi95.so', '/opt/gurobi/linux64/lib64/libgurobi95.so', '/opt/gurobi951/linux64/lib/libgurobi95.so', '/opt/gurobi951/linux64/lib64/libgurobi95.so', '/opt/gurobi/linux64/lib/libgurobi95.so', '/opt/gurobi/linux64/lib64/libgurobi95.so', '/opt/gurobi950/linux64/lib/libgurobi95.so', '/opt/gurobi950/linux64/lib64/libgurobi95.so', '/opt/gurobi/linux64/lib/libgurobi95.so', '/opt/gurobi/linux64/lib64/libgurobi95.so', '/opt/gurobi911/linux64/lib/libgurobi91.so', '/opt/gurobi911/linux64/lib64/libgurobi91.so', '/opt/gurobi/linux64/lib/libgurobi91.so', '/opt/gurobi/linux64/lib64/libgurobi91.so', '/opt/gurobi910/linux64/lib/libgurobi91.so', '/opt/gurobi910/linux64/lib64/libgurobi91.so', '/opt/gurobi/linux64/lib/libgurobi91.so', '/opt/gurobi/linux64/lib64/libgurobi91.so', '/opt/gurobi903/linux64/lib/libgurobi90.so', '/opt/gurobi903/linux64/lib64/libgurobi90.so', '/opt/gurobi/linux64/lib/libgurobi90.so', '/opt/gurobi/linux64/lib64/libgurobi90.so', '/opt/gurobi902/linux64/lib/libgurobi90.so', '/opt/gurobi902/linux64/lib64/libgurobi90.so', '/opt/gurobi/linux64/lib/libgurobi90.so', '/opt/gurobi/linux64/lib64/libgurobi90.so', '/opt/gurobi811/linux64/lib/libgurobi81.so', '/opt/gurobi811/linux64/lib64/libgurobi81.so', '/opt/gurobi/linux64/lib/libgurobi81.so', '/opt/gurobi/linux64/lib64/libgurobi81.so', '/opt/gurobi801/linux64/lib/libgurobi80.so', '/opt/gurobi801/linux64/lib64/libgurobi80.so', '/opt/gurobi/linux64/lib/libgurobi80.so', '/opt/gurobi/linux64/lib64/libgurobi80.so', '/opt/gurobi752/linux64/lib/libgurobi75.so', '/opt/gurobi752/linux64/lib64/libgurobi75.so', '/opt/gurobi/linux64/lib/libgurobi75.so', '/opt/gurobi/linux64/lib64/libgurobi75.so', '/opt/gurobi/linux64/lib/libgurobi.so.12.0.1', '/opt/gurobi/linux64/lib/libgurobi.so.12.0.0', '/opt/gurobi/linux64/lib/libgurobi.so.11.0.3', '/opt/gurobi/linux64/lib/libgurobi.so.11.0.2', '/opt/gurobi/linux64/lib/libgurobi.so.11.0.1', '/opt/gurobi/linux64/lib/libgurobi.so.11.0.0', '/opt/gurobi/linux64/lib/libgurobi.so.10.0.3', '/opt/gurobi/linux64/lib/libgurobi.so.10.0.2', '/opt/gurobi/linux64/lib/libgurobi.so.10.0.1', '/opt/gurobi/linux64/lib/libgurobi.so.10.0.0', '/opt/gurobi/linux64/lib/libgurobi.so.9.5.2', '/opt/gurobi/linux64/lib/libgurobi.so.9.5.1', '/opt/gurobi/linux64/lib/libgurobi.so.9.5.0]. If you know where it is, pass the full path to 'LoadGurobiDynamicLibrary()'.
+I1026 22:37:52.459421  164645 linear_programming.cc:39] Supports for solver GUROBI_LP not linked in.
+I1026 22:37:52.459422  164645 linear_programming.cc:31] ---- Linear programming example with CPLEX_LP ----
+I1026 22:37:52.459423  164645 linear_programming.cc:39] Supports for solver CPLEX_LP not linked in.
+I1026 22:37:52.459424  164645 linear_programming.cc:31] ---- Linear programming example with GLPK_LP ----
+I1026 22:37:52.459425  164645 linear_programming.cc:39] Supports for solver GLPK_LP not linked in.
+I1026 22:37:52.459425  164645 linear_programming.cc:31] ---- Linear programming example with XPRESS_LP ----
+W1026 22:37:52.459430  164645 environment.cc:213] Environment variable XPRESSDIR undefined.
+W1026 22:37:52.459436  164645 environment.cc:279] NOT_FOUND: Could not find the Xpress shared library. Looked in: [/opt/xpressmp/lib/libxprs.so]. Please check environment variable XPRESSDIR
+
+I1026 22:37:52.459438  164645 linear_programming.cc:39] Supports for solver XPRESS_LP not linked in.
+I1026 22:37:52.459438  164645 linear_programming.cc:31] ---- Linear programming example with PDLP ----
+I1026 22:37:52.459448  164645 linear_programming.cc:78] Number of variables = 3
+I1026 22:37:52.459449  164645 linear_programming.cc:79] Number of constraints = 3
+I1026 22:37:52.459854  164645 linear_programming.cc:88] Problem solved in 0 milliseconds
+I1026 22:37:52.459859  164645 linear_programming.cc:91] Optimal objective value = 733.334
+I1026 22:37:52.459861  164645 linear_programming.cc:94] x1 = 33.3324
+I1026 22:37:52.459862  164645 linear_programming.cc:95] x2 = 66.6682
+I1026 22:37:52.459863  164645 linear_programming.cc:96] x3 = 0
+I1026 22:37:52.459864  164645 linear_programming.cc:98] Advanced usage:
+I1026 22:37:52.459865  164645 linear_programming.cc:99] Problem solved in 256 iterations
+I1026 22:37:52.459865  164645 linear_programming.cc:100] x1: reduced cost = 5.58153e-07
+I1026 22:37:52.459867  164645 linear_programming.cc:101] x2: reduced cost = -2.67579e-07
+I1026 22:37:52.459868  164645 linear_programming.cc:102] x3: reduced cost = -2.66667
+I1026 22:37:52.459869  164645 linear_programming.cc:104] c0: dual value = 3.33333 activity = 100.001
+I1026 22:37:52.459871  164645 linear_programming.cc:106] c1: dual value = 0.666667 activity = 599.997
+I1026 22:37:52.459872  164645 linear_programming.cc:108] c2: dual value = -0 activity = 200.001
+I1026 22:37:52.459874  164645 linear_programming.cc:31] ---- Linear programming example with HIGHS_LP ----
+I1026 22:37:52.459876  164645 linear_programming.cc:39] Supports for solver HIGHS_LP not linked in.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_linear_programming" end time: Oct 26 22:37 -03
+"test_linear_programming" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:37 -03

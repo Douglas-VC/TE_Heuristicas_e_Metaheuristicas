@@ -1,0 +1,22 @@
+Start testing: Oct 26 22:37 -03
+----------------------------------------------------------
+1/1 Testing: test_simple_sat_program
+1/1 Test: test_simple_sat_program
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/simple_sat_program/build/bin/simple_sat_program"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/simple_sat_program/build
+"test_simple_sat_program" start time: Oct 26 22:37 -03
+Output:
+----------------------------------------------------------
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761529079.924464  165325 simple_sat_program.cc:53] x = 1
+I0000 00:00:1761529079.924502  165325 simple_sat_program.cc:54] y = 0
+I0000 00:00:1761529079.924505  165325 simple_sat_program.cc:55] z = 0
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_simple_sat_program" end time: Oct 26 22:37 -03
+"test_simple_sat_program" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:37 -03

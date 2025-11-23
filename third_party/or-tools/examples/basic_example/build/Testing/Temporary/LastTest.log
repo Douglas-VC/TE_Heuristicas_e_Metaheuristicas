@@ -1,0 +1,30 @@
+Start testing: Oct 26 22:37 -03
+----------------------------------------------------------
+1/1 Testing: test_basic_example
+1/1 Test: test_basic_example
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/basic_example/build/bin/basic_example"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/basic_example/build
+"test_basic_example" start time: Oct 26 22:37 -03
+Output:
+----------------------------------------------------------
+I1026 22:37:51.251790  164550 basic_example.cc:30] Google OR-Tools version : 9.12.4544
+I1026 22:37:51.252330  164550 basic_example.cc:46] Number of variables = 2
+I1026 22:37:51.252347  164550 basic_example.cc:56] Number of constraints = 1
+I1026 22:37:51.252348  164550 basic_example.cc:68] Solving with Glop solver v9.12.4544
+I1026 22:37:51.252514  164550 basic_example.cc:74] Status: MPSOLVER_OPTIMAL
+I1026 22:37:51.252529  164550 basic_example.cc:85] Solution:
+I1026 22:37:51.252530  164550 basic_example.cc:86] Objective value = 4
+I1026 22:37:51.252538  164550 basic_example.cc:87] x = 1
+I1026 22:37:51.252539  164550 basic_example.cc:88] y = 1
+I1026 22:37:51.252540  164550 basic_example.cc:92] Advanced usage:
+I1026 22:37:51.252540  164550 basic_example.cc:93] Problem solved in 0 milliseconds
+I1026 22:37:51.252542  164550 basic_example.cc:94] Problem solved in 0 iterations
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_basic_example" end time: Oct 26 22:37 -03
+"test_basic_example" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:37 -03

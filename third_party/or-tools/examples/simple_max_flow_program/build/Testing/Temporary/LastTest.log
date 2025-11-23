@@ -1,0 +1,31 @@
+Start testing: Oct 26 22:37 -03
+----------------------------------------------------------
+1/1 Testing: test_simple_max_flow_program
+1/1 Test: test_simple_max_flow_program
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/simple_max_flow_program/build/bin/simple_max_flow_program"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/simple_max_flow_program/build
+"test_simple_max_flow_program" start time: Oct 26 22:37 -03
+Output:
+----------------------------------------------------------
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761529075.550478  164944 simple_max_flow_program.cc:55] Max flow: 60
+I0000 00:00:1761529075.550522  164944 simple_max_flow_program.cc:56] 
+I0000 00:00:1761529075.550523  164944 simple_max_flow_program.cc:57]   Arc    Flow / Capacity
+I0000 00:00:1761529075.550524  164944 simple_max_flow_program.cc:59] 0 -> 1  20  / 20
+I0000 00:00:1761529075.550527  164944 simple_max_flow_program.cc:59] 0 -> 2  30  / 30
+I0000 00:00:1761529075.550528  164944 simple_max_flow_program.cc:59] 0 -> 3  10  / 10
+I0000 00:00:1761529075.550528  164944 simple_max_flow_program.cc:59] 1 -> 2  0  / 40
+I0000 00:00:1761529075.550529  164944 simple_max_flow_program.cc:59] 1 -> 4  20  / 30
+I0000 00:00:1761529075.550530  164944 simple_max_flow_program.cc:59] 2 -> 3  10  / 10
+I0000 00:00:1761529075.550531  164944 simple_max_flow_program.cc:59] 2 -> 4  20  / 20
+I0000 00:00:1761529075.550531  164944 simple_max_flow_program.cc:59] 3 -> 2  0  / 5
+I0000 00:00:1761529075.550532  164944 simple_max_flow_program.cc:59] 3 -> 4  20  / 20
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_simple_max_flow_program" end time: Oct 26 22:37 -03
+"test_simple_max_flow_program" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:37 -03

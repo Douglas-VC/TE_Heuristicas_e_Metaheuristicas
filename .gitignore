@@ -1,0 +1,10 @@
+# CLion specific files
+.idea/
+
+# CMake generated files
+cmake-build-*/
+/build
+
+/.vscode
+
+results.csv

@@ -1,0 +1,169 @@
+Start testing: Oct 26 22:38 -03
+----------------------------------------------------------
+1/1 Testing: test_nurses_cp
+1/1 Test: test_nurses_cp
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/nurses_cp/build/bin/nurses_cp"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/nurses_cp/build
+"test_nurses_cp" start time: Oct 26 22:38 -03
+Output:
+----------------------------------------------------------
+I1026 22:38:06.595641  165740 nurses_cp.cc:36] Nurses: 0 1 2 3
+I1026 22:38:06.595690  165740 nurses_cp.cc:45] Shifts: 0 1 2 3
+I1026 22:38:06.595692  165740 nurses_cp.cc:53] Days: 0 1 2 3 4 5 6
+I1026 22:38:06.810800  165740 nurses_cp.cc:185] Number of solutions: 18144
+I1026 22:38:06.810817  165740 nurses_cp.cc:186] 
+I1026 22:38:06.810818  165740 nurses_cp.cc:191] Solution 859:
+I1026 22:38:06.810819  165740 nurses_cp.cc:193] Day 0:
+I1026 22:38:06.810820  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810824  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810824  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810825  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810826  165740 nurses_cp.cc:193] Day 1:
+I1026 22:38:06.810826  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810827  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810827  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810828  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810829  165740 nurses_cp.cc:193] Day 2:
+I1026 22:38:06.810829  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 2
+I1026 22:38:06.810830  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 1
+I1026 22:38:06.810830  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810831  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810831  165740 nurses_cp.cc:193] Day 3:
+I1026 22:38:06.810832  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 2
+I1026 22:38:06.810832  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810833  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810833  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810834  165740 nurses_cp.cc:193] Day 4:
+I1026 22:38:06.810835  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 2
+I1026 22:38:06.810835  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810836  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810837  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810837  165740 nurses_cp.cc:193] Day 5:
+I1026 22:38:06.810838  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 3
+I1026 22:38:06.810838  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810839  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810839  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810840  165740 nurses_cp.cc:193] Day 6:
+I1026 22:38:06.810840  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 3
+I1026 22:38:06.810841  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810842  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810842  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810843  165740 nurses_cp.cc:191] Solution 2034:
+I1026 22:38:06.810843  165740 nurses_cp.cc:193] Day 0:
+I1026 22:38:06.810844  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810845  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 1
+I1026 22:38:06.810845  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810846  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810846  165740 nurses_cp.cc:193] Day 1:
+I1026 22:38:06.810847  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810847  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810848  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810849  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810849  165740 nurses_cp.cc:193] Day 2:
+I1026 22:38:06.810850  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810850  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810851  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810851  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 3
+I1026 22:38:06.810852  165740 nurses_cp.cc:193] Day 3:
+I1026 22:38:06.810853  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810853  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810854  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810855  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 3
+I1026 22:38:06.810855  165740 nurses_cp.cc:193] Day 4:
+I1026 22:38:06.810856  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810856  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810857  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810858  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810858  165740 nurses_cp.cc:193] Day 5:
+I1026 22:38:06.810859  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810859  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810860  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810860  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810861  165740 nurses_cp.cc:193] Day 6:
+I1026 22:38:06.810862  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810862  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 1
+I1026 22:38:06.810863  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810863  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810864  165740 nurses_cp.cc:191] Solution 5091:
+I1026 22:38:06.810864  165740 nurses_cp.cc:193] Day 0:
+I1026 22:38:06.810865  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810866  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 3
+I1026 22:38:06.810866  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 2
+I1026 22:38:06.810867  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810867  165740 nurses_cp.cc:193] Day 1:
+I1026 22:38:06.810868  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810868  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 3
+I1026 22:38:06.810869  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 2
+I1026 22:38:06.810870  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810870  165740 nurses_cp.cc:193] Day 2:
+I1026 22:38:06.810871  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810871  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810872  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810872  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810873  165740 nurses_cp.cc:193] Day 3:
+I1026 22:38:06.810873  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810874  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810875  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810875  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810876  165740 nurses_cp.cc:193] Day 4:
+I1026 22:38:06.810876  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810877  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 3
+I1026 22:38:06.810878  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810878  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810879  165740 nurses_cp.cc:193] Day 5:
+I1026 22:38:06.810879  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810880  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 3
+I1026 22:38:06.810880  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 2
+I1026 22:38:06.810881  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 1
+I1026 22:38:06.810882  165740 nurses_cp.cc:193] Day 6:
+I1026 22:38:06.810882  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810883  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 3
+I1026 22:38:06.810883  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 2
+I1026 22:38:06.810884  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810884  165740 nurses_cp.cc:191] Solution 7003:
+I1026 22:38:06.810885  165740 nurses_cp.cc:193] Day 0:
+I1026 22:38:06.810886  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810886  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810887  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810888  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810888  165740 nurses_cp.cc:193] Day 1:
+I1026 22:38:06.810889  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810889  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810890  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810890  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 3
+I1026 22:38:06.810891  165740 nurses_cp.cc:193] Day 2:
+I1026 22:38:06.810892  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810892  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810893  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 0
+I1026 22:38:06.810893  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 3
+I1026 22:38:06.810894  165740 nurses_cp.cc:193] Day 3:
+I1026 22:38:06.810894  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 0
+I1026 22:38:06.810895  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810896  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 1
+I1026 22:38:06.810896  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 3
+I1026 22:38:06.810897  165740 nurses_cp.cc:193] Day 4:
+I1026 22:38:06.810897  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810898  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810898  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810899  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810900  165740 nurses_cp.cc:193] Day 5:
+I1026 22:38:06.810900  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810901  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 2
+I1026 22:38:06.810901  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810902  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 0
+I1026 22:38:06.810902  165740 nurses_cp.cc:193] Day 6:
+I1026 22:38:06.810903  165740 nurses_cp.cc:195] Nurse 0 assigned to Task 1
+I1026 22:38:06.810904  165740 nurses_cp.cc:195] Nurse 1 assigned to Task 0
+I1026 22:38:06.810904  165740 nurses_cp.cc:195] Nurse 2 assigned to Task 3
+I1026 22:38:06.810905  165740 nurses_cp.cc:195] Nurse 3 assigned to Task 2
+I1026 22:38:06.810905  165740 nurses_cp.cc:201] Advanced usage:
+I1026 22:38:06.810906  165740 nurses_cp.cc:202] Time: 215ms
+<end of output>
+Test time =   0.22 sec
+----------------------------------------------------------
+Test Passed.
+"test_nurses_cp" end time: Oct 26 22:38 -03
+"test_nurses_cp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:38 -03

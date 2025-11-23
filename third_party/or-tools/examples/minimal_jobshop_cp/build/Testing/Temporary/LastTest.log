@@ -1,0 +1,46 @@
+Start testing: Oct 26 22:38 -03
+----------------------------------------------------------
+1/1 Testing: test_minimal_jobshop_cp
+1/1 Test: test_minimal_jobshop_cp
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/minimal_jobshop_cp/build/bin/minimal_jobshop_cp"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/minimal_jobshop_cp/build
+"test_minimal_jobshop_cp" start time: Oct 26 22:38 -03
+Output:
+----------------------------------------------------------
+I1026 22:38:09.851977  165938 minimal_jobshop_cp.cc:41] Machines:  0 1 2
+I1026 22:38:09.852011  165938 minimal_jobshop_cp.cc:51] Jobs:
+I1026 22:38:09.852016  165938 minimal_jobshop_cp.cc:59] Job 0: [(0, 3)(1, 2)(2, 2)]
+
+I1026 22:38:09.852018  165938 minimal_jobshop_cp.cc:59] Job 1: [(0, 2)(2, 1)(1, 4)]
+
+I1026 22:38:09.852019  165938 minimal_jobshop_cp.cc:59] Job 2: [(1, 4)(2, 3)]
+
+I1026 22:38:09.852020  165938 minimal_jobshop_cp.cc:69] Horizon: 21
+I1026 22:38:09.852181  165938 search.cc:308] Start search (memory used = 12.80 MB)
+I1026 22:38:09.852252  165938 search.cc:308] Root node processed (time = 0 ms, constraints = 39, memory used = 12.80 MB)
+I1026 22:38:09.852330  165938 search.cc:308] Solution #0 (objective = 14, time = 0 ms, branches = 6, failures = 0, depth = 6, memory used = 12.80 MB)
+I1026 22:38:09.852385  165938 search.cc:308] Solution #1 (objective = 12, improvement rate = -200000%/s, objective maximum = 14, time = 0 ms, branches = 8, failures = 4, depth = 4, memory used = 12.80 MB)
+I1026 22:38:09.852413  165938 search.cc:308] Solution #2 (objective = 11, improvement rate = -100000%/s, objective maximum = 14, time = 0 ms, branches = 10, failures = 6, depth = 3, memory used = 12.80 MB)
+I1026 22:38:09.852428  165938 search.cc:308] Finished search tree (time = 0 ms, branches = 10, failures = 9, memory used = 12.80 MB)
+I1026 22:38:09.852438  165938 search.cc:308] End search (time = 1 ms, branches = 10, failures = 9, memory used = 12.80 MB, speed = 10000 branches/s)
+I1026 22:38:09.852442  165938 minimal_jobshop_cp.cc:159] Optimal Schedule Length: 11
+I1026 22:38:09.852445  165938 minimal_jobshop_cp.cc:160] 
+I1026 22:38:09.852445  165938 minimal_jobshop_cp.cc:162] Optimal Schedule:
+I1026 22:38:09.852449  165938 minimal_jobshop_cp.cc:171] Machine 0: Job_0_0 Job_1_0 
+I1026 22:38:09.852454  165938 minimal_jobshop_cp.cc:171] Machine 1: Job_2_0 Job_0_1 Job_1_2 
+I1026 22:38:09.852456  165938 minimal_jobshop_cp.cc:171] Machine 2: Job_1_1 Job_0_2 Job_2_1 
+I1026 22:38:09.852459  165938 minimal_jobshop_cp.cc:189] Time Intervals for Tasks: 
+I1026 22:38:09.852459  165938 minimal_jobshop_cp.cc:191] Machine 0: [( 0, 0),( 3, 3)][( 3, 3),( 5, 5)]
+I1026 22:38:09.852460  165938 minimal_jobshop_cp.cc:191] Machine 1: [( 0, 0),( 4, 4)][( 4, 4),( 6, 6)][( 6, 7),(10, 11)]
+I1026 22:38:09.852461  165938 minimal_jobshop_cp.cc:191] Machine 2: [( 5, 5),( 6, 6)][( 6, 6),( 8, 8)][( 8, 8),(11, 11)]
+I1026 22:38:09.852461  165938 minimal_jobshop_cp.cc:193] Advanced usage:
+I1026 22:38:09.852462  165938 minimal_jobshop_cp.cc:194] Time: 0ms
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_minimal_jobshop_cp" end time: Oct 26 22:38 -03
+"test_minimal_jobshop_cp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:38 -03

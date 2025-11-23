@@ -1,0 +1,45 @@
+Start testing: Oct 26 22:37 -03
+----------------------------------------------------------
+1/1 Testing: test_integer_programming
+1/1 Test: test_integer_programming
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/integer_programming/build/bin/integer_programming"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/integer_programming/build
+"test_integer_programming" start time: Oct 26 22:37 -03
+Output:
+----------------------------------------------------------
+I1026 22:37:53.647967  164743 integer_programming.cc:28] ---- Integer programming example with CBC ----
+I1026 22:37:53.648611  164743 integer_programming.cc:64] Number of variables = 2
+I1026 22:37:53.648622  164743 integer_programming.cc:65] Number of constraints = 2
+I1026 22:37:53.649838  164743 integer_programming.cc:72] Solution:
+I1026 22:37:53.649856  164743 integer_programming.cc:73] x = 3
+I1026 22:37:53.649864  164743 integer_programming.cc:74] y = 2
+I1026 22:37:53.649865  164743 integer_programming.cc:75] Optimal objective value = 23
+I1026 22:37:53.649867  164743 integer_programming.cc:76] 
+I1026 22:37:53.649867  164743 integer_programming.cc:77] Advanced usage:
+I1026 22:37:53.649868  164743 integer_programming.cc:78] Problem solved in 1 milliseconds
+I1026 22:37:53.649869  164743 integer_programming.cc:79] Problem solved in 1 iterations
+I1026 22:37:53.649870  164743 integer_programming.cc:80] Problem solved in 0 branch-and-bound nodes
+I1026 22:37:53.649894  164743 integer_programming.cc:28] ---- Integer programming example with SAT ----
+I1026 22:37:53.649908  164743 integer_programming.cc:64] Number of variables = 2
+I1026 22:37:53.649910  164743 integer_programming.cc:65] Number of constraints = 2
+I1026 22:37:53.654820  164743 integer_programming.cc:72] Solution:
+I1026 22:37:53.654828  164743 integer_programming.cc:73] x = 3
+I1026 22:37:53.654833  164743 integer_programming.cc:74] y = 2
+I1026 22:37:53.654834  164743 integer_programming.cc:75] Optimal objective value = 23
+I1026 22:37:53.654835  164743 integer_programming.cc:76] 
+I1026 22:37:53.654836  164743 integer_programming.cc:77] Advanced usage:
+I1026 22:37:53.654837  164743 integer_programming.cc:78] Problem solved in 4 milliseconds
+I1026 22:37:53.654838  164743 integer_programming.cc:79] Problem solved in 0 iterations
+I1026 22:37:53.654839  164743 integer_programming.cc:80] Problem solved in 0 branch-and-bound nodes
+I1026 22:37:53.654842  164743 integer_programming.cc:28] ---- Integer programming example with SCIP ----
+I1026 22:37:53.655588  164743 integer_programming.cc:64] Number of variables = 2
+I1026 22:37:53.655594  164743 integer_programming.cc:65] Number of constraints = 2
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_integer_programming" end time: Oct 26 22:37 -03
+"test_integer_programming" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:37 -03

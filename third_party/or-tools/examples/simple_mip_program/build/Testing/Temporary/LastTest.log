@@ -1,0 +1,30 @@
+Start testing: Oct 26 22:37 -03
+----------------------------------------------------------
+1/1 Testing: test_simple_mip_program
+1/1 Test: test_simple_mip_program
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/simple_mip_program/build/bin/simple_mip_program"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/simple_mip_program/build
+"test_simple_mip_program" start time: Oct 26 22:37 -03
+Output:
+----------------------------------------------------------
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761529078.645217  165227 simple_mip_program.cc:39] Number of variables = 2
+I0000 00:00:1761529078.645266  165227 simple_mip_program.cc:53] Number of constraints = 2
+I0000 00:00:1761529078.645610  165227 simple_mip_program.cc:73] Solution:
+I0000 00:00:1761529078.645615  165227 simple_mip_program.cc:74] Objective value = 23
+I0000 00:00:1761529078.645622  165227 simple_mip_program.cc:75] x = 3
+I0000 00:00:1761529078.645624  165227 simple_mip_program.cc:76] y = 2
+I0000 00:00:1761529078.645626  165227 simple_mip_program.cc:80] 
+Advanced usage:
+I0000 00:00:1761529078.645626  165227 simple_mip_program.cc:81] Problem solved in 1 milliseconds
+I0000 00:00:1761529078.645629  165227 simple_mip_program.cc:82] Problem solved in 0 iterations
+I0000 00:00:1761529078.645629  165227 simple_mip_program.cc:83] Problem solved in 1 branch-and-bound nodes
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_simple_mip_program" end time: Oct 26 22:37 -03
+"test_simple_mip_program" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:37 -03

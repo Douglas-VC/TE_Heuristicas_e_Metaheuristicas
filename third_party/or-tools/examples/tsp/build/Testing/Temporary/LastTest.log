@@ -1,0 +1,27 @@
+Start testing: Oct 26 22:38 -03
+----------------------------------------------------------
+1/1 Testing: test_tsp
+1/1 Test: test_tsp
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/tsp/build/bin/tsp"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/tsp/build
+"test_tsp" start time: Oct 26 22:38 -03
+Output:
+----------------------------------------------------------
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761529083.434722  165542 tsp.cc:77] Status: ROUTING_SUCCESS
+I0000 00:00:1761529083.434761  165542 tsp.cc:83] Objective: 4384
+I0000 00:00:1761529083.434768  165542 tsp.cc:86] Route for Vehicle 0:
+I0000 00:00:1761529083.434772  165542 tsp.cc:95] 0 -> 9 -> 5 -> 8 -> 6 -> 2 -> 10 -> 16 -> 14 -> 13 -> 12 -> 11 -> 15 -> 3 -> 4 -> 1 -> 7 -> 0
+I0000 00:00:1761529083.434773  165542 tsp.cc:96] Distance of the route: 4384m
+I0000 00:00:1761529083.434774  165542 tsp.cc:97] 
+I0000 00:00:1761529083.434775  165542 tsp.cc:98] Advanced usage:
+I0000 00:00:1761529083.434775  165542 tsp.cc:99] Problem solved in 1ms
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_tsp" end time: Oct 26 22:38 -03
+"test_tsp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:38 -03

@@ -1,0 +1,120 @@
+Start testing: Oct 26 22:38 -03
+----------------------------------------------------------
+1/1 Testing: test_nurses_sat
+1/1 Test: test_nurses_sat
+Command: "/home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/nurses_sat/build/bin/nurses_sat"
+Directory: /home/douglasvc/Downloads/or-tools_amd64_ubuntu-24.04_cpp_v9.12.4544/or-tools_x86_64_Ubuntu-24.04_cpp_v9.12.4544/examples/nurses_sat/build
+"test_nurses_sat" start time: Oct 26 22:38 -03
+Output:
+----------------------------------------------------------
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761529088.353425  165839 nurses_sat.cc:148] Solution 0
+I0000 00:00:1761529088.353473  165839 nurses_sat.cc:150] Day 0
+I0000 00:00:1761529088.353476  165839 nurses_sat.cc:162]   Nurse 0 does not work
+I0000 00:00:1761529088.353477  165839 nurses_sat.cc:157]   Nurse 1 works shift 0
+I0000 00:00:1761529088.353478  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353479  165839 nurses_sat.cc:157]   Nurse 3 works shift 2
+I0000 00:00:1761529088.353480  165839 nurses_sat.cc:150] Day 1
+I0000 00:00:1761529088.353480  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353481  165839 nurses_sat.cc:162]   Nurse 1 does not work
+I0000 00:00:1761529088.353482  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353482  165839 nurses_sat.cc:157]   Nurse 3 works shift 0
+I0000 00:00:1761529088.353483  165839 nurses_sat.cc:150] Day 2
+I0000 00:00:1761529088.353484  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353485  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353485  165839 nurses_sat.cc:157]   Nurse 2 works shift 0
+I0000 00:00:1761529088.353486  165839 nurses_sat.cc:162]   Nurse 3 does not work
+I0000 00:00:1761529088.353498  165839 nurses_sat.cc:148] Solution 1
+I0000 00:00:1761529088.353500  165839 nurses_sat.cc:150] Day 0
+I0000 00:00:1761529088.353500  165839 nurses_sat.cc:157]   Nurse 0 works shift 0
+I0000 00:00:1761529088.353501  165839 nurses_sat.cc:162]   Nurse 1 does not work
+I0000 00:00:1761529088.353502  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353503  165839 nurses_sat.cc:157]   Nurse 3 works shift 2
+I0000 00:00:1761529088.353503  165839 nurses_sat.cc:150] Day 1
+I0000 00:00:1761529088.353504  165839 nurses_sat.cc:162]   Nurse 0 does not work
+I0000 00:00:1761529088.353505  165839 nurses_sat.cc:157]   Nurse 1 works shift 2
+I0000 00:00:1761529088.353506  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353507  165839 nurses_sat.cc:157]   Nurse 3 works shift 0
+I0000 00:00:1761529088.353508  165839 nurses_sat.cc:150] Day 2
+I0000 00:00:1761529088.353508  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353509  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353510  165839 nurses_sat.cc:157]   Nurse 2 works shift 0
+I0000 00:00:1761529088.353511  165839 nurses_sat.cc:162]   Nurse 3 does not work
+I0000 00:00:1761529088.353519  165839 nurses_sat.cc:148] Solution 2
+I0000 00:00:1761529088.353520  165839 nurses_sat.cc:150] Day 0
+I0000 00:00:1761529088.353521  165839 nurses_sat.cc:157]   Nurse 0 works shift 0
+I0000 00:00:1761529088.353522  165839 nurses_sat.cc:162]   Nurse 1 does not work
+I0000 00:00:1761529088.353522  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353523  165839 nurses_sat.cc:157]   Nurse 3 works shift 2
+I0000 00:00:1761529088.353524  165839 nurses_sat.cc:150] Day 1
+I0000 00:00:1761529088.353524  165839 nurses_sat.cc:157]   Nurse 0 works shift 1
+I0000 00:00:1761529088.353525  165839 nurses_sat.cc:157]   Nurse 1 works shift 2
+I0000 00:00:1761529088.353526  165839 nurses_sat.cc:162]   Nurse 2 does not work
+I0000 00:00:1761529088.353527  165839 nurses_sat.cc:157]   Nurse 3 works shift 0
+I0000 00:00:1761529088.353528  165839 nurses_sat.cc:150] Day 2
+I0000 00:00:1761529088.353528  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353529  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353530  165839 nurses_sat.cc:157]   Nurse 2 works shift 0
+I0000 00:00:1761529088.353530  165839 nurses_sat.cc:162]   Nurse 3 does not work
+I0000 00:00:1761529088.353538  165839 nurses_sat.cc:148] Solution 3
+I0000 00:00:1761529088.353540  165839 nurses_sat.cc:150] Day 0
+I0000 00:00:1761529088.353540  165839 nurses_sat.cc:157]   Nurse 0 works shift 0
+I0000 00:00:1761529088.353541  165839 nurses_sat.cc:162]   Nurse 1 does not work
+I0000 00:00:1761529088.353542  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353543  165839 nurses_sat.cc:157]   Nurse 3 works shift 2
+I0000 00:00:1761529088.353543  165839 nurses_sat.cc:150] Day 1
+I0000 00:00:1761529088.353544  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353544  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353546  165839 nurses_sat.cc:162]   Nurse 2 does not work
+I0000 00:00:1761529088.353546  165839 nurses_sat.cc:157]   Nurse 3 works shift 0
+I0000 00:00:1761529088.353547  165839 nurses_sat.cc:150] Day 2
+I0000 00:00:1761529088.353548  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353548  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353550  165839 nurses_sat.cc:157]   Nurse 2 works shift 0
+I0000 00:00:1761529088.353551  165839 nurses_sat.cc:162]   Nurse 3 does not work
+I0000 00:00:1761529088.353557  165839 nurses_sat.cc:148] Solution 4
+I0000 00:00:1761529088.353558  165839 nurses_sat.cc:150] Day 0
+I0000 00:00:1761529088.353559  165839 nurses_sat.cc:162]   Nurse 0 does not work
+I0000 00:00:1761529088.353559  165839 nurses_sat.cc:157]   Nurse 1 works shift 0
+I0000 00:00:1761529088.353560  165839 nurses_sat.cc:157]   Nurse 2 works shift 1
+I0000 00:00:1761529088.353561  165839 nurses_sat.cc:157]   Nurse 3 works shift 2
+I0000 00:00:1761529088.353561  165839 nurses_sat.cc:150] Day 1
+I0000 00:00:1761529088.353562  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353563  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353563  165839 nurses_sat.cc:162]   Nurse 2 does not work
+I0000 00:00:1761529088.353564  165839 nurses_sat.cc:157]   Nurse 3 works shift 0
+I0000 00:00:1761529088.353564  165839 nurses_sat.cc:150] Day 2
+I0000 00:00:1761529088.353565  165839 nurses_sat.cc:157]   Nurse 0 works shift 2
+I0000 00:00:1761529088.353566  165839 nurses_sat.cc:157]   Nurse 1 works shift 1
+I0000 00:00:1761529088.353567  165839 nurses_sat.cc:157]   Nurse 2 works shift 0
+I0000 00:00:1761529088.353568  165839 nurses_sat.cc:162]   Nurse 3 does not work
+I0000 00:00:1761529088.353568  165839 nurses_sat.cc:169] Stop search after 5 solutions.
+I0000 00:00:1761529088.353605  165839 nurses_sat.cc:180] Statistics
+I0000 00:00:1761529088.353610  165839 nurses_sat.cc:181] CpSolverResponse summary:
+status: FEASIBLE
+objective: 0
+best_bound: 0
+integers: 36
+booleans: 36
+conflicts: 5
+branches: 268
+propagations: 523
+integer_propagations: 767
+restarts: 131
+lp_iterations: 0
+walltime: 0.00196705
+usertime: 0.00196707
+deterministic_time: 0.000182905
+gap_integral: 0
+solution_fingerprint: 0x1d293e0fcff90608
+
+I0000 00:00:1761529088.353742  165839 nurses_sat.cc:182] solutions found : 5
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_nurses_sat" end time: Oct 26 22:38 -03
+"test_nurses_sat" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 26 22:38 -03
